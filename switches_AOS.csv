@@ -1,0 +1,6 @@
+12000,15.0564617314931,AdamW,Lion,"no AdamW/SGD-M condition, GSI >= 0.65",0.1,True,c = m_hat,1.0
+45400,56.96361355081556,Lion,SGD,stagnation,100.0,True,u = (eta_SGD/eta_Lion) c (eq. 9 with c),100.0
+49600,62.23337515683814,SGD,Lion,"no AdamW/SGD-M condition, GSI >= 0.65",0.01,True,c = (eta_SGD/eta_Lion) u (eq. 10),100.0
+54800,68.75784190715181,Lion,SGD,"high_curvature, t/T >= 0.65",100.0,True,u = (eta_SGD/eta_Lion) c (eq. 9 with c),100.0
+62600,78.54454203262233,SGD,AdamW,"high_gns, high_curvature",0.1,True,m_hat = (eta_AdamW/eta_SGD)(1-mu) u (inverse of eq. 9),0.009999999999999998
+67200,84.31618569636136,AdamW,SGD,"high_curvature, t/T >= 0.65",10.0,True,u = (eta_SGD/eta_AdamW) m_hat (eq. 9),10.0
